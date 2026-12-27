@@ -22,3 +22,36 @@ rustc-ice-*.txt
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# Frontend dependencies and output
+node_modules/
+/dist/
+/coverage/
+/.pnpm-store/
+/.npm/
+
+# Local environment; preserve configuration templates
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Root review exports and local diagnostics/databases
+/difference*.md
+/git-diff*.patch
+/git-diff*.txt
+/local-diagnostics/
+/local-data/
+/test-results/
+/installer-output/
+/*.log
+
+# Keep lockfiles, shared settings, docs assets and sanitized runs tracked.
